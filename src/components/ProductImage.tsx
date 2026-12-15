@@ -1,4 +1,4 @@
-import { FALLBACK_IMAGE } from '../../fallback';
+import { FALLBACK_IMAGE } from '@/data/fallback';
 
 interface Props {
   src: string;
