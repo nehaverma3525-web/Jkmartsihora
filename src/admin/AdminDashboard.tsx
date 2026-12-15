@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { Category, Product, StoreSettings, Order, OrderStatus, Variant, Coupon } from '@/services/storeService';
 import { storeService, formatINR, ORDER_STATUSES, openWhatsApp, buildVerificationMessage } from '@/services/storeService';
-import ImageUploadField from './ImageUploadField';
+import ImageUploadField from '../components/ImageUploadField';
 import BulkProducts from './BulkProducts';
 import CouponsTab from './CouponsTab';
 import ProductImage from '@/components/ProductImage';
