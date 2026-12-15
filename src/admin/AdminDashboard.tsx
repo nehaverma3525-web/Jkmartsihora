@@ -2,8 +2,8 @@ import { useState } from 'react';
 import type { Category, Product, StoreSettings, Order, OrderStatus, Variant, Coupon } from '@/services/storeService';
 import { storeService, formatINR, ORDER_STATUSES, openWhatsApp, buildVerificationMessage } from '@/services/storeService';
 import ImageUploadField from '../components/ImageUploadField';
-import BulkProducts from './BulkProducts';
-import CouponsTab from './CouponsTab';
+import BulkProducts from '../components/BulkProducts';
+import CouponsTab from '../components/CouponsTab';
 import ProductImage from '@/components/ProductImage';
 import {
   LayoutDashboard, Package, Tags, ShoppingCart, Settings, LogOut, Plus, Pencil, Trash2, X,
